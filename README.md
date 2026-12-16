@@ -22,4 +22,9 @@ A curated collection of high-quality frontend prompts for AI coding agents. Buil
 
 ## วิธีใช้งาน
 
-คลิกชื่อโปรเจกต์ในตารางแล้วคัดลอก Prompt ในกรอบโค้ดไปใช้กับ AI Coding Agent ในโปรเจกต์ใหม่ หากต้องการเปรียบเทียบหลายโมเดล ให้ต่อท้ายด้วย [Master Prompt](MASTER-PROMPT.md) และใช้ไฟล์เริ่มต้นชุดเดียวกันทุกครั้ง
+**One Prompt, One Project** — แต่ละโปรเจกต์ใช้ Prompt เดียวได้เลย
+
+1. คลิกชื่อโปรเจกต์ที่สนใจจากตารางด้านบน
+2. คัดลอก Prompt ทั้งหมดในกรอบโค้ด
+3. เปิดโปรเจกต์ใหม่แล้ววาง Prompt ใน Claude Code, Codex, Cursor หรือ AI Coding Agent ที่คุณใช้
+4. รันเว็บไซต์เพื่อดูผลลัพธ์ แล้วลองปรับแต่งตามต้องการ
