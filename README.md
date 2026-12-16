@@ -9,13 +9,17 @@ A curated collection of high-quality frontend prompts for AI coding agents. Buil
 
 | # | Project | Design Style | Highlights |
 |---|---|---|---|
-| 01 | VOID | Cinematic Luxury | 3D Product Experience |
-| 02 | FORMA | Swiss Editorial | Experimental Typography |
-| 03 | ORBITAL | Sci-Fi Interface | Interactive Planet |
-| 04 | BRUT. | Neo-Brutalism | Physics Interaction |
-| 05 | AETHER | Organic Minimalism | Fluid Animation |
-| 06 | VELOCITY | Motorsport | Scroll Storytelling |
-| 07 | NOCTURNE | Japanese Minimalism | Cinematic Photography |
-| 08 | FREQUENCY | Experimental Audio | Audio Visualization |
-| 09 | STRATA | Architectural Editorial | Horizontal Scrolling |
-| 10 | SYNAPSE | Generative Design | Interactive Neural Network |
+| 01 | [VOID](prompts/01-void.md) | Cinematic Luxury | 3D Product Experience |
+| 02 | [FORMA](prompts/02-forma.md) | Swiss Editorial | Experimental Typography |
+| 03 | [ORBITAL](prompts/03-orbital.md) | Sci-Fi Interface | Interactive Planet |
+| 04 | [BRUT.](prompts/04-brut.md) | Neo-Brutalism | Physics Interaction |
+| 05 | [AETHER](prompts/05-aether.md) | Organic Minimalism | Fluid Animation |
+| 06 | [VELOCITY](prompts/06-velocity.md) | Motorsport | Scroll Storytelling |
+| 07 | [NOCTURNE](prompts/07-nocturne.md) | Japanese Minimalism | Cinematic Photography |
+| 08 | [FREQUENCY](prompts/08-frequency.md) | Experimental Audio | Audio Visualization |
+| 09 | [STRATA](prompts/09-strata.md) | Architectural Editorial | Horizontal Scrolling |
+| 10 | [SYNAPSE](prompts/10-synapse.md) | Generative Design | Interactive Neural Network |
+
+## วิธีใช้งาน
+
+คลิกชื่อโปรเจกต์ในตารางแล้วคัดลอก Prompt ในกรอบโค้ดไปใช้กับ AI Coding Agent ในโปรเจกต์ใหม่ หากต้องการเปรียบเทียบหลายโมเดล ให้ต่อท้ายด้วย [Master Prompt](MASTER-PROMPT.md) และใช้ไฟล์เริ่มต้นชุดเดียวกันทุกครั้ง
