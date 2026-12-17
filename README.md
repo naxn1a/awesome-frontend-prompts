@@ -20,6 +20,16 @@ A curated collection of high-quality frontend prompts for AI coding agents. Buil
 | 09 | [STRATA](prompts/09-strata.md) | Architectural Editorial | Horizontal Scrolling |
 | 10 | [SYNAPSE](prompts/10-synapse.md) | Generative Design | Interactive Neural Network |
 
+## ภาพตัวอย่างทั้ง 10 โปรเจกต์
+
+| 01–05 | 06–10 |
+|:---:|:---:|
+| [![VOID homepage](screenshots/01.jpg)](screenshots/01.jpg)<br>**[01 · VOID](prompts/01-void.md)** | [![VELOCITY homepage](screenshots/06.jpg)](screenshots/06.jpg)<br>**[06 · VELOCITY](prompts/06-velocity.md)** |
+| [![FORMA homepage](screenshots/02.jpg)](screenshots/02.jpg)<br>**[02 · FORMA](prompts/02-forma.md)** | [![NOCTURNE homepage](screenshots/07.jpg)](screenshots/07.jpg)<br>**[07 · NOCTURNE](prompts/07-nocturne.md)** |
+| [![ORBITAL homepage](screenshots/03.jpg)](screenshots/03.jpg)<br>**[03 · ORBITAL](prompts/03-orbital.md)** | [![FREQUENCY homepage](screenshots/08.jpg)](screenshots/08.jpg)<br>**[08 · FREQUENCY](prompts/08-frequency.md)** |
+| [![BRUT. homepage](screenshots/04.jpg)](screenshots/04.jpg)<br>**[04 · BRUT.](prompts/04-brut.md)** | [![STRATA homepage](screenshots/09.jpg)](screenshots/09.jpg)<br>**[09 · STRATA](prompts/09-strata.md)** |
+| [![AETHER homepage](screenshots/05.jpg)](screenshots/05.jpg)<br>**[05 · AETHER](prompts/05-aether.md)** | [![SYNAPSE homepage](screenshots/10.jpg)](screenshots/10.jpg)<br>**[10 · SYNAPSE](prompts/10-synapse.md)** |
+
 ## วิธีใช้งาน
 
 **One Prompt, One Project** — แต่ละโปรเจกต์ใช้ Prompt เดียวได้เลย
