@@ -1,11 +1,76 @@
 # VELOCITY — Electric hypercar
 
 ```text
-Build a launch page for the fictional VELOCITY X1 electric hypercar using Three.js and GSAP ScrollTrigger. Combine carbon #0A0A0A, orange #FF4D00, gunmetal #292929 and white #F4F4F0. Use condensed numerals, diagonal framing and precise measurement lines.
+Build a cinematic automotive product experience for
+"VELOCITY X1", a fictional electric hypercar.
 
-Open on LED headlights in a black industrial studio. As visitors scroll, switch on studio lights in sequence, reveal the silhouette, orbit the front bumper and introduce the model name as the studio becomes a racing tunnel. Use an original detailed vehicle model or a consistent rendered sequence with matching variant imagery.
+ART DIRECTION
+Create a high-performance digital experience combining
+motorsport graphics, industrial engineering, and cinematic
+automotive advertising.
 
-Choreograph exterior, aerodynamics, electric powertrain, battery architecture and cockpit scenes. Trace illustrative airflow around the body with curved particle paths. Present fictional performance figures in giant animated type including 0–100 km/h in 2.1 seconds, 1,200 hp and 680 km estimated range.
+The entire website should communicate speed, precision,
+power, and advanced technology.
 
-Finish with a rotatable configurator. Change paint, wheel design, interior material, headlights and studio or outdoor lighting. Show the relevant angle when a finish changes. Preserve all selections across views and provide a reset.
+VISUAL IDENTITY
+- Carbon black (#0A0A0A)
+- Racing orange (#FF4D00)
+- Gunmetal gray (#292929)
+- Warm white (#F4F4F0)
+- Ultra-condensed display typography
+- Racing-inspired numbers
+- Diagonal compositions
+- Technical measurement lines
+
+HERO EXPERIENCE
+Create a dramatic full-screen scene featuring an original
+futuristic electric hypercar inside a dark industrial studio.
+
+Begin with only the LED headlights visible.
+
+As the user scrolls:
+- Studio lights activate sequentially.
+- The vehicle silhouette emerges.
+- The camera moves around the front bumper.
+- Typography reveals the model name.
+- The environment transitions into a racing tunnel.
+
+SCROLL STORYTELLING
+Build a continuous cinematic sequence with distinct scenes.
+
+01 — Exterior design
+02 — Aerodynamics
+03 — Electric powertrain
+04 — Battery architecture
+05 — Interior cockpit
+06 — Performance specifications
+07 — Vehicle configurator
+
+Create animated airflow visualization around the vehicle
+using particle trails and curved paths.
+
+INTERACTIVE CONFIGURATOR
+- Change exterior paint
+- Switch wheel designs
+- Change interior materials
+- Rotate the vehicle
+- Toggle headlights
+- Switch between studio and outdoor environments
+
+PERFORMANCE SECTION
+Create oversized animated fictional specifications:
+- 0–100 km/h in 2.1 seconds
+- 1,200 horsepower
+- 680 km estimated range
+
+Use a real-time 3D model where feasible.
+Otherwise create a high-quality image sequence with
+consistent vehicle design and camera progression.
+
+TECHNOLOGY
+React, Three.js, GSAP ScrollTrigger, WebGL.
+
+Avoid generic feature grids and traditional dealership UI.
+
+The experience should feel like directing a car commercial.
 ```
