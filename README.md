@@ -5,6 +5,10 @@ A curated collection of high-quality frontend prompts for AI coding agents. Buil
 
 เน้นงานระดับ Creative Developer ที่ให้ความรู้สึกเหมือนเว็บไซต์ประกวด Awwwards สามารถนำไปทดสอบกับ Claude Code, Codex, Cursor หรือ AI ตัวอื่นเพื่อเปรียบเทียบคุณภาพได้เลย
 
+## [▶ ดูรีวิวฉบับเต็มบน YouTube](https://youtu.be/WQi6FnUcoGE)
+
+[![ภาพปกวิดีโอรีวิว Frontend Prompts](screenshots/youtube-review.png)](https://youtu.be/WQi6FnUcoGE)
+
 ## Project Gallery
 
 | | |
