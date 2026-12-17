@@ -1,9 +1,77 @@
 # BRUT. — Streetwear
 
 ```text
-Build BRUT., an underground streetwear drop, with Matter.js and GSAP. Combine photocopied punk posters, skate zines, torn paper, halftones and hand-drawn marks. Use #EFFF00 yellow, black, #FF38A4 pink, #F7F5EE paper and #153BFF blue. Apply thick outlines, solid offset shadows and condensed lettering.
+Create a wildly expressive interactive landing page for
+"BRUT.", an underground experimental streetwear brand.
 
-Set “WEAR THE NOISE” behind throwable product cutouts, stickers, smileys, loose letters and price tags. Match collision bodies to visible objects. Add gravity and reset controls. Contain objects inside the stage after resize. Keep navigation and checkout outside the simulation.
+ART DIRECTION
+Combine neo-brutalism, punk zines, photocopied posters,
+skate culture, and contemporary anti-design.
 
-Follow a pausable announcement strip with tilted collection shots. Let visitors drag garments onto a mannequin or tap to equip each layer. Show selected sizes and add the entire outfit to a shopping bag with a sticker animation. Allow edits and removal. Create a full-screen lookbook, a countdown with a real expired state and an oversized demo newsletter form. Switch section colors abruptly while keeping prices and actions readable.
+The experience should feel rebellious, playful,
+unpredictable, and intentionally chaotic while maintaining
+excellent usability.
+
+COLOR PALETTE
+- Acid yellow (#EFFF00)
+- Pure black (#000000)
+- Hot pink (#FF38A4)
+- Paper white (#F7F5EE)
+- Electric blue (#153BFF)
+
+VISUAL LANGUAGE
+- Thick black borders
+- Hard offset shadows
+- Oversized condensed typography
+- Rotated product images
+- Torn paper textures
+- Sticker graphics
+- Halftone patterns
+- Hand-drawn annotations
+- Deliberately overlapping elements
+
+HERO EXPERIENCE
+Create an enormous headline reading "WEAR THE NOISE".
+
+Surround it with physically simulated objects:
+- Stickers
+- Product cutouts
+- Smiley faces
+- Typography fragments
+- Price tags
+- Geometric shapes
+
+Use Matter.js to make objects draggable, throwable,
+and responsive to collisions.
+
+Provide a reset button and an optional gravity toggle.
+
+PAGE STRUCTURE
+- Chaotic physics playground
+- Fast-moving announcement strips
+- Latest collection
+- Interactive outfit builder
+- Full-screen lookbook
+- Limited drop countdown
+- Shopping bag
+- Oversized newsletter signup
+
+INTERACTIONS
+- Products tilt and rotate on hover
+- Drag clothing items onto a styled mannequin
+- Sticker-like add-to-cart animations
+- Bold color changes between sections
+- Interactive shopping bag
+- Playful cursor feedback
+
+Make all primary navigation and purchasing controls
+stable and accessible despite the visual chaos.
+
+TECHNOLOGY
+React, Matter.js, GSAP, CSS transforms.
+
+Avoid minimal SaaS design, subtle corporate aesthetics,
+soft shadows, and predictable symmetrical layouts.
+
+Make this website feel like a digital playground.
 ```
