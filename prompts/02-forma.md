@@ -1,9 +1,70 @@
 # FORMA — Creative studio
 
 ```text
-Create a Swiss editorial landing page for FORMA, an independent Zurich design studio. Use CSS Grid, GSAP and a variable grotesk font. Compose a printed exhibition catalogue on #F3F1EB paper with #101010 ink and a single #FF3217 geometric form that follows the pointer. Establish a 12-column grid, hairline rules, sharp corners and dramatic differences in scale.
+Create an experimental editorial landing page for "FORMA",
+an independent creative design studio based in Zurich.
 
-Stretch FORMA across the viewport, deliberately cropping decorative letter edges. Tuck navigation, coordinates and a live Zurich clock into the remaining space. Add a working grid overlay switch.
+ART DIRECTION
+Combine Swiss International Typographic Style, contemporary
+graphic design, and experimental digital editorial layouts.
 
-Reveal a manifesto line by line through masks. Build a numbered project index with floating photographic previews on hover or focus. Open each entry into a full-bleed case study with a clear return path. Follow with a type playground where visitors drag a specimen, edit its text, change weight, tracking and size, then reset it. Close with studio philosophy, portraits, awards and contact details. Alternate vertical labels, open space and bold color inversions. Avoid card grids and shadows.
+Make the website feel like an interactive design magazine
+with the precision of a printed exhibition catalogue.
+
+VISUAL IDENTITY
+- Warm off-white background (#F3F1EB)
+- Rich black typography (#101010)
+- Signal red accent (#FF3217)
+- Strict 12-column grid
+- Visible grid references
+- Sharp corners
+- Hairline dividers
+- Oversized grotesk typography
+- Asymmetrical compositions
+
+HERO
+Create a dramatic typographic composition.
+
+Display the word FORMA at nearly the full viewport width.
+Allow selected letters to extend beyond the viewport edges.
+
+Arrange small studio information, coordinates, local time,
+and navigation around the oversized typography.
+
+Introduce a single red geometric shape that responds
+to pointer movement.
+
+CONTENT STRUCTURE
+- Typographic manifesto
+- Selected works index
+- Full-bleed project photography
+- Experimental typography playground
+- Studio philosophy
+- Team portraits
+- Awards and recognition
+- Contact information
+
+INTERACTIONS
+- Hovering project names reveals floating image previews
+  that follow the cursor.
+- Clicking a project expands it into an editorial case study.
+- Animate typography using line-by-line masked reveals.
+- Create draggable typography with adjustable weight,
+  tracking, and scale.
+- Add an interactive grid overlay toggle.
+- Use bold color inversion during selected transitions.
+
+LAYOUT REQUIREMENTS
+Give every section a unique editorial composition.
+Experiment with unusual alignment, extreme scale differences,
+intentional empty space, and vertical text.
+
+Avoid repeated card grids, rounded containers, shadows,
+decorative gradients, and generic agency layouts.
+
+TECHNOLOGY
+React, GSAP, CSS Grid, variable fonts.
+
+The result should demonstrate exceptional typography,
+art direction, and compositional confidence.
 ```
